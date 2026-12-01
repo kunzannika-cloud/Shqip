@@ -1,0 +1,25 @@
+{
+  "id": "./Shqip_v4.html",
+  "name": "Shqip – Kosovo-Albanisch",
+  "short_name": "Shqip",
+  "start_url": "./Shqip_v4.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f5fa",
+  "theme_color": "#244aa5",
+  "lang": "de",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
