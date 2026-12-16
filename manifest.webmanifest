@@ -1,8 +1,8 @@
 {
-  "id": "./Shqip_v4.html",
+  "id": "./index.html",
   "name": "Shqip – Kosovo-Albanisch",
   "short_name": "Shqip",
-  "start_url": "./Shqip_v4.html",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f3f5fa",
